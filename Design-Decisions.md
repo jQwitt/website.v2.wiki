@@ -11,4 +11,7 @@ All code should be tested, even my crummy component code on a small personal sit
 # Whats with those SCSS imports?
 Given that I work on this project in my limited free time, a couple working solutions to problems have been thrown together to get to my MVP. I plan to revisit the way I use styles, especially global variables, and refactor in order to optimize my code. 
 
+# Commit Size? 
+Large commits are error prone as well as a huge hassle for PR review - this was not lost on me as I pushed five to six thousand line commits to this repo. Due to the fact this is a solo project, and I'm attempting to build out this site very quickly, my initial commits are quite large. Future commits will be much smaller and in line with something that a coworker would willingly review.  
+
 _More coming soon!_ 
