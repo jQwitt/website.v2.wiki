@@ -12,3 +12,5 @@ _// Important or influential sources I used to create this project..._
 [React Testing Library Queries](https://testing-library.com/docs/dom-testing-library/api-queries)
 
 [Testing Components the Right Way](https://dev.to/bahdcoder_47/testing-react-components-the-right-way-with-react-testing-library-5h8d)
+
+[Jest SVG mocking](https://github.com/gregberge/svgr/issues/83)
