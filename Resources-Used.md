@@ -1,9 +1,9 @@
 _// Important or influential sources I used to create this project..._
 
 # Testing
-[Testing React Apps](https://jestjs.io/docs/en/tutorial-react)
+[Testing React Apps with Jest](https://jestjs.io/docs/en/tutorial-react)
 
-[Intro to the React Testing Library](https://www.leighhalliday.com/introduction-react-testing-library)
+[React Testing Library](https://testing-library.com/docs/react-testing-library/intro)
 
 [Firing Events in React Testing Library ](https://www.leighhalliday.com/firing-events-react-testing-library)
 
